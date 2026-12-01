@@ -511,15 +511,15 @@
   ],
   "last_result": {
     "dry_run": false,
-    "pending_count": 1,
-    "posted_count": 1,
+    "pending_count": 0,
+    "posted_count": 0,
     "repaired_count": 0,
     "skipped_count": 0,
     "would_post_count": 0,
     "would_repair_count": 0
   },
-  "last_run_at": "2026-11-23T15:10:16.962578+00:00",
-  "latest_public_execution_seen": 604,
+  "last_run_at": "2026-12-01T05:35:45.075517+00:00",
+  "latest_public_execution_seen": 605,
   "latest_tdcj_execution_seen": 605,
   "most_recent_post": {
     "execution": 605,
